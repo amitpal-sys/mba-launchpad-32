@@ -1,0 +1,12 @@
+Major Task,What falls inside,Min Hours,Typical Hours
+Learning Hub UI foundation,"Tabs + fade, toast system, modal base, responsive layout",12,20
+Video Bytes,"Card grid + hover + duration badge, video modal player (play/seek/time), view-all toast, sample 4 videos",18,30
+Audio Bytes (basic),"Card grid + hover + duration, audio modal (play/seek/time), view-all toast, sample 4 audios",14,24
+Audio waveform (advanced),"Waveform viz + pause/seek sync + fallback",16,32
+Personalized Learning Plan (UI + basic metrics),"Stats cards UI, goal bar (animated), milestones UI, module cards with %",24,44
+Recommended for You (rule-based) + Module modal,"Rec cards + progress ring + CME badge, module modal (objectives, checklist UI), view-all toast, rule engine",28,56
+Actions (minimum),"Start/Continue (simple routing), Add to plan (simple/save/enroll), permissions",12,24
+Data model + admin setup,"Custom fields, tagging, content entry workflow, basic admin screens/config",8,16
+QA + accessibility (minimum),"Mobile + major browsers, keyboard/modal focus, media edge cases",16,32
+Deployment + docs,"Install/upgrade notes, admin guide, handover",6,12
+
