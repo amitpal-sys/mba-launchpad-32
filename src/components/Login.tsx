@@ -5,6 +5,7 @@ import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Separator } from "@/components/ui/separator";
 import { GraduationCap, Mail, Lock, User, Users, Settings, ArrowLeft } from "lucide-react";
+import { useTextField } from "@/hooks/use-text-field";
 
 interface LoginProps {
   onLogin: (role: 'faculty' | 'student' | 'staff') => void;
@@ -14,8 +15,8 @@ type UserRole = 'faculty' | 'student' | 'staff';
 
 export default function Login({ onLogin }: LoginProps) {
   const [selectedRole, setSelectedRole] = useState<UserRole | null>(null);
-  const [email, setEmail] = useState("");
-  const [password, setPassword] = useState("");
+  const emailField = useTextField("");
+  const passwordField = useTextField("");
 
   const handleLogin = () => {
     if (selectedRole) {
@@ -26,8 +27,8 @@ export default function Login({ onLogin }: LoginProps) {
 
   const handleBackToRoleSelection = () => {
     setSelectedRole(null);
-    setEmail("");
-    setPassword("");
+    emailField.clear();
+    passwordField.clear();
   };
 
   const roleOptions = [
@@ -188,8 +189,7 @@ export default function Login({ onLogin }: LoginProps) {
                       id="email"
                       type="email"
                       placeholder="Enter your email"
-                      value={email}
-                      onChange={(e) => setEmail(e.target.value)}
+                      {...emailField.bind}
                       className="pl-10 bg-background border-border focus:border-primary transition-all duration-300"
                     />
                   </div>
@@ -203,8 +203,7 @@ export default function Login({ onLogin }: LoginProps) {
                       id="password"
                       type="password"
                       placeholder="Enter your password"
-                      value={password}
-                      onChange={(e) => setPassword(e.target.value)}
+                      {...passwordField.bind}
                       className="pl-10 bg-background border-border focus:border-primary transition-all duration-300"
                     />
                   </div>
